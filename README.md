@@ -86,16 +86,10 @@ Interface defaults to English; PT-BR can be switched. Chat language depends on O
 
 **Can I use it in Portuguese?** Yes.
 
-## Support & links
+## Support
 
-- Issues: https://github.com/DevEMFranco/chatbarside-for-opencode/issues
-- Discussions: https://github.com/DevEMFranco/chatbarside-for-opencode/discussions
-- Legal docs: `docs/` in the repository
+- Questions and support: use the Q&A tab on the Marketplace/Open VSX listing for this extension.
 
 ## Disclaimer
 
 ChatBarSide is an independent project. It is not affiliated with, endorsed by, or maintained by the OpenCode team. OpenCode and the OpenCode logo are trademarks of Anomaly.
-
----
-
-Para a versão em português, veja [`README.pt-BR.md`](README.pt-BR.md).
