@@ -1,6 +1,6 @@
 ﻿# Terms of Use
 
-**Last updated: 2026-12-07**
+**Last updated: 2026-12-11**
 
 ChatBarSide is an independent project. It is not affiliated with, endorsed by, or maintained by the OpenCode team. OpenCode and the OpenCode logo are trademarks of Anomaly.
 
@@ -10,7 +10,7 @@ ChatBarSide is currently in Early Access. Accounts, billing and the PRO plan are
 
 ## License
 
-The source code is licensed under the MIT License and provided "as is", without warranties of any kind.
+The software is proprietary and licensed — not sold — under the LICENSE that accompanies it, and is provided "as is", without warranties of any kind.
 
 ## Bring your own key (BYOK)
 
@@ -33,7 +33,7 @@ To the maximum extent permitted by law, ChatBarSide is provided "as is" without 
 
 ## PT-BR — Termos de Uso
 
-**Última atualização: 2026-12-07**
+**Última atualização: 2026-12-11**
 
 ChatBarSide é um projeto independente. Não é afiliado, endossado ou mantido pelo time do OpenCode. OpenCode e o logotipo do OpenCode são marcas registradas da Anomaly.
 
@@ -43,7 +43,7 @@ O ChatBarSide está em Early Access. Contas, cobrança e o plano PRO ainda não 
 
 ## Licença
 
-O código-fonte é licenciado sob MIT e fornecido "as is", sem garantias.
+O software é proprietário e licenciado — não vendido — sob a LICENÇA que o acompanha, e é fornecido "as is", sem garantias.
 
 ## BYOK
 
