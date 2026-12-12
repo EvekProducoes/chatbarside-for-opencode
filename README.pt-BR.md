@@ -10,15 +10,15 @@ Converse com o OpenCode dentro da barra lateral do editor, envie código selecio
 
 | Tela inicial de instalação — o ChatBarSide detecta a ausência do CLI do OpenCode e mostra o comando certo | Chat nativo (bolhas estilo WhatsApp, seletores de modelo e agente) |
 |---|---|
-| <img src="docs/screenshots/gate.png" width="420" alt="Tela inicial do ChatBarSide: CLI do OpenCode não instalado, comando de instalação com botão de copiar, abrir terminal e verificar novamente"> | <img src="docs/screenshots/chat.png" width="420" alt="Chat nativo do ChatBarSide na barra lateral do VS Code, com lista de conversas, respostas com código e composer"> |
+| <img src="https://raw.githubusercontent.com/EvekProducoes/chatbarside-for-opencode/main/docs/screenshots/gate.png" width="420" alt="Tela inicial do ChatBarSide: CLI do OpenCode não instalado, comando de instalação com botão de copiar, abrir terminal e verificar novamente"> | <img src="https://raw.githubusercontent.com/EvekProducoes/chatbarside-for-opencode/main/docs/screenshots/chat.png" width="420" alt="Chat nativo do ChatBarSide na barra lateral do VS Code, com lista de conversas, respostas com código e composer"> |
 
 | Conectado — agora escolha a pasta de trabalho (passo 2 da primeira instalação) |
 |---|
-| <img src="docs/screenshots/choose-folder.png" width="420" alt="ChatBarSide conectado ao OpenCode, pedindo para abrir a pasta do projeto para registrar as novas conversas nela"> |
+| <img src="https://raw.githubusercontent.com/EvekProducoes/chatbarside-for-opencode/main/docs/screenshots/choose-folder.png" width="420" alt="ChatBarSide conectado ao OpenCode, pedindo para abrir a pasta do projeto para registrar as novas conversas nela"> |
 
 | Painel de conexão — URL do serviço, modo, workspace, versão do CLI, provedores | Tela de logs de diagnóstico | Paleta de comandos slash |
 |---|---|---|
-| <img src="docs/screenshots/connection.png" width="300" alt="Painel de conexão do ChatBarSide com status do serviço, workspace e provedores"> | <img src="docs/screenshots/logs.png" width="300" alt="Tela de logs embutida do ChatBarSide com filtro, copiar, baixar e limpar"> | <img src="docs/screenshots/slash-commands.png" width="300" alt="Paleta de comandos slash do ChatBarSide no composer, por exemplo /redo e /review"> |
+| <img src="https://raw.githubusercontent.com/EvekProducoes/chatbarside-for-opencode/main/docs/screenshots/connection.png" width="300" alt="Painel de conexão do ChatBarSide com status do serviço, workspace e provedores"> | <img src="https://raw.githubusercontent.com/EvekProducoes/chatbarside-for-opencode/main/docs/screenshots/logs.png" width="300" alt="Tela de logs embutida do ChatBarSide com filtro, copiar, baixar e limpar"> | <img src="https://raw.githubusercontent.com/EvekProducoes/chatbarside-for-opencode/main/docs/screenshots/slash-commands.png" width="300" alt="Paleta de comandos slash do ChatBarSide no composer, por exemplo /redo e /review"> |
 
 ## Recursos
 

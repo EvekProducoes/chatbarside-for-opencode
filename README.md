@@ -10,15 +10,15 @@ Chat with OpenCode inside your editor sidebar, send selected code in one click, 
 
 | First-run install gate — ChatBarSide detects the missing OpenCode CLI and shows the install command | Native chat — WhatsApp-style bubbles, model & agent pickers |
 |---|---|
-| <img src="docs/screenshots/gate.png" width="420" alt="ChatBarSide first-run gate: OpenCode CLI not installed, install command with copy button, open-terminal shortcut and verify action"> | <img src="docs/screenshots/chat.png" width="420" alt="ChatBarSide native chat in the VS Code sidebar with conversation list, highlighted code answers and composer"> |
+| <img src="https://raw.githubusercontent.com/EvekProducoes/chatbarside-for-opencode/main/docs/screenshots/gate.png" width="420" alt="ChatBarSide first-run gate: OpenCode CLI not installed, install command with copy button, open-terminal shortcut and verify action"> | <img src="https://raw.githubusercontent.com/EvekProducoes/chatbarside-for-opencode/main/docs/screenshots/chat.png" width="420" alt="ChatBarSide native chat in the VS Code sidebar with conversation list, highlighted code answers and composer"> |
 
 | Connected — now choose your working folder (step 2 of first install) |
 |---|
-| <img src="docs/screenshots/choose-folder.png" width="420" alt="ChatBarSide connected to OpenCode, prompting to open a project folder so new conversations are filed under it"> |
+| <img src="https://raw.githubusercontent.com/EvekProducoes/chatbarside-for-opencode/main/docs/screenshots/choose-folder.png" width="420" alt="ChatBarSide connected to OpenCode, prompting to open a project folder so new conversations are filed under it"> |
 
 | Connection panel — service URL, mode, workspace, CLI version, providers | Diagnostics logs view | Slash commands palette |
 |---|---|---|
-| <img src="docs/screenshots/connection.png" width="300" alt="ChatBarSide connection panel showing service status, workspace and providers"> | <img src="docs/screenshots/logs.png" width="300" alt="ChatBarSide built-in logs view with filter, copy, download and clear actions"> | <img src="docs/screenshots/slash-commands.png" width="300" alt="ChatBarSide slash command palette in the composer, e.g. /redo and /review"> |
+| <img src="https://raw.githubusercontent.com/EvekProducoes/chatbarside-for-opencode/main/docs/screenshots/connection.png" width="300" alt="ChatBarSide connection panel showing service status, workspace and providers"> | <img src="https://raw.githubusercontent.com/EvekProducoes/chatbarside-for-opencode/main/docs/screenshots/logs.png" width="300" alt="ChatBarSide built-in logs view with filter, copy, download and clear actions"> | <img src="https://raw.githubusercontent.com/EvekProducoes/chatbarside-for-opencode/main/docs/screenshots/slash-commands.png" width="300" alt="ChatBarSide slash command palette in the composer, e.g. /redo and /review"> |
 
 ## Features
 
